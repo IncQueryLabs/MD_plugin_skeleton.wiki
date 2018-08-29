@@ -9,6 +9,8 @@ Let's say you want to expose some functionality that uses the MagicDraw API and 
 Create a class that implements `com.nomagic.magicdraw.commandline.CommandLineAction`:
 
 ```java
+package com.example;
+
 public class ExampleAction implements CommandLineAction {
 
 	private StartupReportConfiguration getConfiguration() {
@@ -28,6 +30,8 @@ public class ExampleAction implements CommandLineAction {
 Register the action during your plugin's initialization:
 
 ```java
+package com.example;
+
 public class ExamplePlugin extends Plugin {
 
 	@Override
@@ -106,11 +110,11 @@ Make sure that these are also included among your plugin's runtime libraries.
 
 ### Create test runner action
 
-* Include your test classes in a suite called `AllTests`
+* Include your test classes in a suite (e.g. called `AllTests`)
 * The following command line action outputs the test report to a subdirectory called `target`:
 
 ```java
-package com.renault.mbsw.mbswwizards.test.runner;
+package com.example;
 
 import org.apache.maven.plugin.surefire.StartupReportConfiguration;
 import org.apache.maven.plugin.surefire.report.DefaultReporterFactory;
@@ -122,7 +126,6 @@ import org.junit.runner.Computer;
 import org.junit.runner.JUnitCore;
 
 import com.nomagic.magicdraw.commandline.CommandLineAction;
-import com.renault.mbsw.mbswwizards.test.AllTests;
 
 public class TestRunner implements CommandLineAction {
 
