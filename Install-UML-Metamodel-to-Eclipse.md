@@ -33,3 +33,4 @@ Viatra engine requires the UML Metamodel to be able to define queries and execut
 
 ## Troubleshooting
  * `Cannot resolve dependency...` There are missing dependencies of "com.nomagic.magicdraw.uml2" which needs to be traversed in the feature.
+ * `Cannot complete the install because one or more required items could not be found` There are missing dependencies of "com.nomagic.magicdraw.uml2" which needs to be traversed in the feature.
