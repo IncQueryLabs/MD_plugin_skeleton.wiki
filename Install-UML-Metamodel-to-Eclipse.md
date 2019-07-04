@@ -61,4 +61,4 @@ This is the current list of dependencies of UML2 plugin `com.nomagic.magicdraw.u
 
 ## Troubleshooting
 - Installation of the UML Metamodel fails: `Cannot complete the install because one or more required items could not be found` 
-  - There are missing dependencies of "com.nomagic.magicdraw.uml2" in the feature: check section **Depenencies of UML2 plugin**.
+  - There are missing dependencies of "com.nomagic.magicdraw.uml2" in the feature: check section **Dependencies of UML2 plugin**.
