@@ -9,7 +9,9 @@ The project uses Gradle to build the MagicDraw Plugin.
 - **debugJava:** It does the same as the **runJava** task but in debug mode. It provides a debug port to debug the Plugin with remotely.
 
 ### Run MD Plugin Tests
-The project's code-base provides an opportunity to define test for the MagicDraw Plugin. The tests are runnable and debug-able from Gradle.
+The project's code-base provides an opportunity to define test for the MagicDraw Plugin. (See more details on the related [wiki page](./MD-Plugin-Test-Environment.md)) 
+
+The tests are runnable and debug-able from Gradle.
 - **runTest:** It builds the MD Plugin and a Test Plugin as well. It installs the plugins in the installed MagicDraw instance then runs the MagicDraw in headless mode to run the tests.
 - **debugTest:** It does the same but in debug mode. It provides a debug port to debug the Plugin with remotely.
 
