@@ -22,7 +22,7 @@ It is possible to define and implement new test cases to the Plugin. All one has
 ## Run Tests
 The defined Test Suites are runnable locally with the `runTest` gradle task and those will be executed automatically on the Jenkins build server after a push to the repository.
 
-See more details about the Gradle tasks and the Jenkins configuration on the related [wiki page](./Buld-and-CI.md).
+See more details about the Gradle tasks and the Jenkins configuration on the related [wiki page](./Buld-and-CI).
 
 ## Evaluate the Test results
 After executing the tests a test report will be created. It will be placed in the `build/install/target` folder. It is a an XML and a valid jUnit report so it is openable with an jUnit capable IDE e.g. with Eclipse.
