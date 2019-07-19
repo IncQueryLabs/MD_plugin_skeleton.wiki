@@ -18,7 +18,7 @@ The tests are runnable and debug-able from Gradle.
 These tasks create a jUnit test result XML. It is available in the `build/install/target` folder.
 
 ### Run Python Code Generation
-The Plugin has a functionality to generate Python code form a SysML MD project. It is runnable with a MagicDraw CommandLineAction which is runnable from Gradle as well.
+The Plugin has a functionality to generate Python code form a SysML MD project. It is runnable with a MagicDraw CommandLineAction which is runnable from Gradle as well. (Check the related [wiki page](./Command-Line-Actions))
 - **runCodeGen:** This Gradle task builds the Plugin and then run the Python Code Generation on an example model.
 
 
