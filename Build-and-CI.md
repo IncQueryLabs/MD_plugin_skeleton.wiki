@@ -32,13 +32,13 @@ The test results are published.
 ![Test Results](imgs/test_results.png)
 
 ### Parametrized Code Generation
-The configuration provides an opportunity to run the Python Code Generation on the Jenkins. It is off by default. There is a build parameter called `CODE_GEN`, which can enable the Code Generation stage.
+The configuration provides an opportunity to run the Python Code Generation on the Jenkins. It is off by default. There is a build parameter called `CODE_GEN`, which can enable the Code Generation stage. With another parameter called `INPUT_PROJECT` it is possible to add the path of any MD Project from the workspace as the input model of the code generation. The default value of the parameter `INPUT_PROJECT` is `../../resources/Python_Codegen_Example.mdzip`, which is a simple example model. 
 
 For the Code Generation let run a Build with parameter. Open a build (e.g. master) and click on `Build with Parameters`.
 
 ![Build with Parameters](imgs/build_with_parameters.png)
 
-Opt in `CODE_GEN` parameter.
+Opt in `CODE_GEN` parameter. Add a new `INPUT_PROJECT` if you wish.
 
 ![CODE_GEN Parameter](imgs/code_gen_param.png)
 
@@ -46,7 +46,6 @@ The `Run Python Code Generation` will be executed after the Plugin Test executio
 
 ![Run Code Generation](imgs/run_code_generation.png)
 
-The generated source code will be published as a build artifact. It will be available under the `Last Successful Artifacts` link.
+The generated source code will be published as a build artifact. It will be available under the `Last Successful Artifacts` or `Build Artifacts`. It will be a zip file named `<MD_PROJECT_NAME>_generated.zip`.
 
 ![Last Artifacts](imgs/artifacts.png)
-![Generated Source Code](imgs/generated_sourcecode.png)
