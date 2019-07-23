@@ -10,4 +10,4 @@ The registered Command Line Action is executable from the command line in headle
 ## Python Code Generation Example
 There is a Command Line Action example in the repository called [CodeGenRunner](https://github.com/IncQueryLabs/MD_plugin_skeleton/blob/master/com.incquerylabs.magicdraw.plugin.example/src/main/java/com/incquerylabs/magicdraw/plugin/example/commands/CodeGenRunner.java). It runs the Plugin's code generation Action on a baked-in example model. 
 
-It is runnable from a Gradle task. The Gradle task is called `runCodeGen'. It is executable on Jenkins as well with a parametrized build. Check the related [wiki page](./Build-and-CI) for more detail.
+It is runnable from a Gradle task. The Gradle task is called `runCodeGen`. It is executable on Jenkins as well with a parametrized build. Check the related [wiki page](./Build-and-CI) for more detail.
